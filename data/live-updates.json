@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-02T11:13:11.972Z",
+  "updatedAt": "2026-12-03T13:45:57.473Z",
   "items": [
+    {
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your",
+      "date": "2026-12-02T17:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "slug": "from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft",
+      "image": "/api/og?title=From%20sovereign%20datacenters%20to%20the%20factory%20floor%3A%20Azure%20on%20your%20terms%20at%20Microsoft%20Ignite%202026&category=azure"
+    },
     {
       "title": "Announcing new builds for 20 November 2026",
       "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
       "slug": "designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200",
       "image": "/api/og?title=Designing%20Azure%20silicon%20on%20Azure%20silicon%3A%20EDA%20workloads%20on%20Cobalt%20200&category=azure"
-    },
-    {
-      "title": "Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
-      "summary": "Azure Failure Prediction and Detection (AFPD) helps reduce interruptions by predicting hardware failures, moving eligible workloads, and notifying customers when action is needed. See what that means for SAP on Azure and",
-      "date": "2026-11-04T16:00:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/",
-      "slug": "predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission",
-      "image": "/api/og?title=Predicting%20and%20detecting%20failures%3A%20How%20Azure%20strengthens%20reliability%20for%20mission-critical%20workloads&category=azure"
     }
   ]
 }

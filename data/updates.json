@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-02T11:13:12.067Z",
+  "lastFetchedAt": "2026-12-03T13:45:57.475Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1184,6 +1184,14 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-11-20T23:56:09.797Z"
+    },
+    {
+      "guid": "https://azure.microsoft.com/en-us/blog/?p=55651",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "slug": "from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft",
+      "category": "azure",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-03T13:45:57.475Z"
     }
   ]
 }
