@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-03T13:45:57.473Z",
+  "updatedAt": "2026-12-04T08:31:01.237Z",
   "items": [
+    {
+      "title": "2026 – A year in recap – Windows Accessibility",
+      "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday momen",
+      "date": "2026-12-03T17:00:00.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+      "slug": "2026-a-year-in-recap-windows-accessibility",
+      "image": "/api/og?title=2026%20%E2%80%93%20A%20year%20in%20recap%20%E2%80%93%20Windows%20Accessibility&category=windows"
+    },
     {
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
       "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your",
@@ -153,15 +162,6 @@
       "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
       "slug": "building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft",
       "image": "/api/og?title=Building%20the%20next%20generation%20of%20multimodal%20AI%20experiences%20with%20fal%20in%20Microsoft%20Foundry&category=azure"
-    },
-    {
-      "title": "Announcing new builds for 6 November 2026",
-      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
-      "date": "2026-11-06T18:05:11.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/11/06/announcing-new-builds-for-6-november-2026/",
-      "slug": "announcing-new-builds-for-6-november-2026",
-      "image": "/api/og?title=Announcing%20new%20builds%20for%206%20November%202026&category=windows"
     },
     {
       "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",

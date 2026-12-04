@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-03T13:45:57.475Z",
+  "lastFetchedAt": "2026-12-04T08:31:01.238Z",
   "seenGuids": [
     "https://blogs.windows.com/blog/2026/04/02/part-3-babylon-js-9-0-openpbr-and-additional-engine-updates/",
     "https://blogs.windows.com/blog/2026/04/03/announcing-windows-11-insider-preview-build-26220-8148-beta-channel/",
@@ -129,7 +129,8 @@
     "https://blogs.windows.com/blog/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
     "https://blogs.windows.com/blog/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
     "https://blogs.windows.com/blog/2026/11/20/announcing-new-builds-for-20-november-2026/",
-    "https://azure.microsoft.com/en-us/blog/?p=55651"
+    "https://azure.microsoft.com/en-us/blog/?p=55651",
+    "https://blogs.windows.com/blog/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
   ],
-  "totalArticles": 129
+  "totalArticles": 130
 }

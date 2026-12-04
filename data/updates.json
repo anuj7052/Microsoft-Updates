@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-03T13:45:57.475Z",
+  "lastFetchedAt": "2026-12-04T08:31:01.238Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1192,6 +1192,14 @@
       "category": "azure",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-03T13:45:57.475Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+      "slug": "2026-a-year-in-recap-windows-accessibility",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-04T08:31:01.238Z"
     }
   ]
 }
