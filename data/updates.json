@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-04T17:51:40.138Z",
+  "lastFetchedAt": "2026-12-05T00:50:02.635Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1200,6 +1200,30 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-04T08:31:01.238Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+      "slug": "post-quantum-certificate-changes-coming-to-microsoft-edge",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-05T00:50:02.634Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "slug": "copilot-code-preview-now-available-to-windows-insiders-build-the-tool-you8217ve",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-05T00:50:02.635Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/04/announcing-new-builds-for-4-december-2026/",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
+      "slug": "announcing-new-builds-for-4-december-2026",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-05T00:50:02.635Z"
     }
   ]
 }

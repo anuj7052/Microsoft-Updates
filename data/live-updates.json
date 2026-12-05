@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-04T17:51:40.138Z",
+  "updatedAt": "2026-12-05T00:50:02.632Z",
   "items": [
+    {
+      "title": "Post-quantum certificate changes coming to Microsoft Edge",
+      "summary": "Recent developments, including the U.S. National Security Agency’ The post Post-quantum certificate changes coming to Microsoft Edge appeared first on Windows Blog.",
+      "date": "2026-12-05T00:00:16.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+      "slug": "post-quantum-certificate-changes-coming-to-microsoft-edge",
+      "image": "/api/og?title=Post-quantum%20certificate%20changes%20coming%20to%20Microsoft%20Edge&category=windows"
+    },
+    {
+      "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you&#8217;ve been wishing for",
+      "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr The post Copilot Code (Preview) now available to Windows Insiders:",
+      "date": "2026-12-04T18:06:50.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "slug": "copilot-code-preview-now-available-to-windows-insiders-build-the-tool-you8217ve",
+      "image": "/api/og?title=Copilot%20Code%20(Preview)%20now%20available%20to%20Windows%20Insiders%3A%20build%20the%20tool%20you%26%238217%3Bve%20been%20wishing%20f&category=windows"
+    },
+    {
+      "title": "Announcing new builds for 4 December 2026",
+      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
+      "date": "2026-12-04T18:05:50.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
+      "slug": "announcing-new-builds-for-4-december-2026",
+      "image": "/api/og?title=Announcing%20new%20builds%20for%204%20December%202026&category=windows"
+    },
     {
       "title": "2026 – A year in recap – Windows Accessibility",
       "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday momen",
@@ -126,33 +153,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
       "slug": "introducing-the-new-microsoft-iq-putting-your-organization8217s-intelligence-to",
       "image": "/api/og?title=Introducing%20the%20new%20Microsoft%20IQ%3A%20Putting%20your%20organization%26%238217%3Bs%20intelligence%20to%20work%20in%20every%20ag&category=azure"
-    },
-    {
-      "title": "Announcing new builds for 16 November 2026",
-      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
-      "date": "2026-11-16T22:05:37.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/",
-      "slug": "announcing-new-builds-for-16-november-2026",
-      "image": "/api/og?title=Announcing%20new%20builds%20for%2016%20November%202026&category=windows"
-    },
-    {
-      "title": "Announcing new builds for 13 November 2026",
-      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta (26H1), Experimental (26H1) and Experimental (Future Platforms) channels only. We will provide updates on the regular Beta ",
-      "date": "2026-11-13T18:05:09.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/",
-      "slug": "announcing-new-builds-for-13-november-2026",
-      "image": "/api/og?title=Announcing%20new%20builds%20for%2013%20November%202026&category=windows"
-    },
-    {
-      "title": "Shop faster and save money with built-in tools in Microsoft Edge",
-      "summary": "It's 11 p.m. Fifteen tabs are open, the reviews don't agree, and you've checked the price three times. Then, just when you think you're done, a promo code box appears with a code you don't have. So, you keep shopping, lo",
-      "date": "2026-11-09T16:55:05.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/11/09/shop-faster-and-save-money-with-built-in-tools-in-microsoft-edge/",
-      "slug": "shop-faster-and-save-money-with-built-in-tools-in-microsoft-edge",
-      "image": "/api/og?title=Shop%20faster%20and%20save%20money%20with%20built-in%20tools%20in%20Microsoft%20Edge&category=windows"
     },
     {
       "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
