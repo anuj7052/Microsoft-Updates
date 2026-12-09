@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T02:52:58.404Z",
+  "updatedAt": "2026-12-09T16:20:16.010Z",
   "items": [
+    {
+      "title": "Windows PC gaming in 2026: More playing, less waiting",
+      "summary": "From LAN parties in a friend's basement to handheld sessions on the go, Windows has been home to PC gaming for more than 30 years. Some players hand-pick every part in their rig. Others play on the same device they use f",
+      "date": "2026-12-09T16:00:39.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+      "slug": "windows-pc-gaming-in-2026-more-playing-less-waiting",
+      "image": "/api/og?title=Windows%20PC%20gaming%20in%202026%3A%20More%20playing%2C%20less%20waiting&category=windows"
+    },
     {
       "title": "Post-quantum certificate changes coming to Microsoft Edge",
       "summary": "Recent developments, including the U.S. National Security Agency’ The post Post-quantum certificate changes coming to Microsoft Edge appeared first on Windows Blog.",
@@ -126,15 +135,6 @@
       "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai/",
       "slug": "windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai",
       "image": "/api/og?title=Windows%20security%20at%20Ignite%202026%3A%20Start%20secure%2C%20protect%20what%20matters%2C%20prepare%20for%20AI&category=windows"
-    },
-    {
-      "title": "Enterprise Deployment of Governed Agents on Windows",
-      "summary": "As AI agents become more capable, they promise substantial productivity gains across enterprise workflows. At the same time, they can collapse familiar execution boundaries and introduce new risk paths—from agent to huma",
-      "date": "2026-11-17T18:15:01.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windowsdeveloper/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
-      "slug": "enterprise-deployment-of-governed-agents-on-windows",
-      "image": "/api/og?title=Enterprise%20Deployment%20of%20Governed%20Agents%20on%20Windows&category=windows"
     },
     {
       "title": "Continuous improvement comes to Microsoft Foundry",

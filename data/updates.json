@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-09T02:52:58.404Z",
+  "lastFetchedAt": "2026-12-09T16:20:16.012Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1224,6 +1224,14 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-05T00:50:02.635Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+      "slug": "windows-pc-gaming-in-2026-more-playing-less-waiting",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-09T16:20:16.012Z"
     }
   ]
 }
