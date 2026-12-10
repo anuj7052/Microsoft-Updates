@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-10T06:23:12.807Z",
+  "updatedAt": "2026-12-10T23:23:48.715Z",
   "items": [
+    {
+      "title": "Making the web a better place to discover and install apps",
+      "summary": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited t",
+      "date": "2026-12-10T17:31:13.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "slug": "making-the-web-a-better-place-to-discover-and-install-apps",
+      "image": "/api/og?title=Making%20the%20web%20a%20better%20place%20to%20discover%20and%20install%20apps&category=windows"
+    },
     {
       "title": "Windows PC gaming in 2026: More playing, less waiting",
       "summary": "From LAN parties in a friend's basement to handheld sessions on the go, Windows has been home to PC gaming for more than 30 years. Some players hand-pick every part in their rig. Others play on the same device they use f",
@@ -126,15 +135,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
       "slug": "azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-ag",
       "image": "/api/og?title=Azure%20Cobalt%20200%20VMs%20now%20available%2C%20proven%20on%20real%20workloads%20and%20built%20for%20the%20agentic%20era&category=azure"
-    },
-    {
-      "title": "Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI",
-      "summary": "AI is changing the threat landscape as fast as it is changing the way we work. Attackers are using AI to find vulnerabilities, build exploits and scale their campaigns faster than ever, shrinking the time between a weakn",
-      "date": "2026-11-17T18:15:58.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai/",
-      "slug": "windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai",
-      "image": "/api/og?title=Windows%20security%20at%20Ignite%202026%3A%20Start%20secure%2C%20protect%20what%20matters%2C%20prepare%20for%20AI&category=windows"
     },
     {
       "title": "Continuous improvement comes to Microsoft Foundry",
