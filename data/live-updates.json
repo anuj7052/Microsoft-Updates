@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:23:48.715Z",
+  "updatedAt": "2026-12-11T12:15:07.333Z",
   "items": [
     {
       "title": "Making the web a better place to discover and install apps",
@@ -9,6 +9,15 @@
       "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "slug": "making-the-web-a-better-place-to-discover-and-install-apps",
       "image": "/api/og?title=Making%20the%20web%20a%20better%20place%20to%20discover%20and%20install%20apps&category=windows"
+    },
+    {
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and ",
+      "date": "2026-12-09T18:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "slug": "azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critic",
+      "image": "/api/og?title=Azure%20Storage%20innovations%3A%20Built%20to%20evolve%20for%20AI%2C%20cloud-native%2C%20and%20mission-critical%20applications&category=azure"
     },
     {
       "title": "Windows PC gaming in 2026: More playing, less waiting",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
       "slug": "stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous",
       "image": "/api/og?title=Stop%20treating%20agents%20as%20one-off%20projects%20and%20start%20running%20them%20as%20a%20continuous%20discipline&category=azure"
-    },
-    {
-      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-      "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, ",
-      "date": "2026-11-05T16:00:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-      "slug": "designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200",
-      "image": "/api/og?title=Designing%20Azure%20silicon%20on%20Azure%20silicon%3A%20EDA%20workloads%20on%20Cobalt%20200&category=azure"
     }
   ]
 }
