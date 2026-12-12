@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-11T12:15:07.333Z",
+  "updatedAt": "2026-12-12T06:03:36.563Z",
   "items": [
+    {
+      "title": "A new collection of Windows wallpapers, designed for you",
+      "summary": "Before you open an app or type a word, your PC has already said something. The wallpaper sets the tone. It can make a device feel calm, expansive, and unmistakably yours. The post A new collection of Windows wallpapers, ",
+      "date": "2026-12-11T17:00:58.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+      "slug": "a-new-collection-of-windows-wallpapers-designed-for-you",
+      "image": "/api/og?title=A%20new%20collection%20of%20Windows%20wallpapers%2C%20designed%20for%20you&category=windows"
+    },
     {
       "title": "Making the web a better place to discover and install apps",
       "summary": "The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited t",
@@ -126,15 +135,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
       "slug": "microsoft-ignite-2026-what8217s-new-in-azure-the-platform-purpose-built-for-ai",
       "image": "/api/og?title=Microsoft%20Ignite%202026%3A%20What%26%238217%3Bs%20new%20in%20Azure%2C%20the%20platform%20purpose-built%20for%20AI&category=azure"
-    },
-    {
-      "title": "Microsoft Ignite 2026: Building Windows for the next era of work",
-      "summary": "Every major shift in computing has changed what people can do at work, and The post Microsoft Ignite 2026: Building Windows for the next era of work appeared first on Windows Blog.",
-      "date": "2026-11-17T18:20:56.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
-      "slug": "microsoft-ignite-2026-building-windows-for-the-next-era-of-work",
-      "image": "/api/og?title=Microsoft%20Ignite%202026%3A%20Building%20Windows%20for%20the%20next%20era%20of%20work&category=windows"
     },
     {
       "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",

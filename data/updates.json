@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-11T12:15:07.338Z",
+  "lastFetchedAt": "2026-12-12T06:03:36.564Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1240,6 +1240,14 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-10T23:23:48.716Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+      "slug": "a-new-collection-of-windows-wallpapers-designed-for-you",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-12T06:03:36.564Z"
     }
   ]
 }
