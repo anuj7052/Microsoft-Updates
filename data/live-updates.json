@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T01:45:28.613Z",
+  "updatedAt": "2026-12-14T17:11:18.041Z",
   "items": [
+    {
+      "title": "More control for developers over focus, media, and performance in complex web apps",
+      "summary": "Imagine you're typing into a search box when a customer support chat finishes loading and suddenly moves your cursor into its own input. Or you close a video panel, only to hear the audio continue playing. Small interrup",
+      "date": "2026-12-14T16:36:37.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+      "slug": "more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps",
+      "image": "/api/og?title=More%20control%20for%20developers%20over%20focus%2C%20media%2C%20and%20performance%20in%20complex%20web%20apps&category=windows"
+    },
     {
       "title": "A new collection of Windows wallpapers, designed for you",
       "summary": "Before you open an app or type a word, your PC has already said something. The wallpaper sets the tone. It can make a device feel calm, expansive, and unmistakably yours. The post A new collection of Windows wallpapers, ",
@@ -99,15 +108,6 @@
       "sourceUrl": "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
       "slug": "hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-micro",
       "image": "/api/og?title=Hybrid%20intelligence%20on%20the%20Web%3A%20Introducing%20Aion%20Instruct%20and%20Prompt%20API%20in%20Microsoft%20Edge&category=windows"
-    },
-    {
-      "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
-      "summary": "https://www.youtube.com/watch?v=eK7msluMltY Summary: Edge for Business is the most used enterprise browser in the world. At Microsoft Ignite 2026, we're introducing new ways for users and agents to get more done. Deeper ",
-      "date": "2026-11-17T18:40:43.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
-      "slug": "edge-for-business-becomes-the-most-used-enterprise-browser-and-unveils-ignite-20",
-      "image": "/api/og?title=Edge%20for%20Business%20becomes%20the%20most%20used%20enterprise%20browser%20and%20unveils%20Ignite%202026%20innovations&category=windows"
     },
     {
       "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",

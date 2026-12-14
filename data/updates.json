@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-14T01:45:28.614Z",
+  "lastFetchedAt": "2026-12-14T17:11:18.043Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1248,6 +1248,14 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-12T06:03:36.564Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+      "slug": "more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-14T17:11:18.043Z"
     }
   ]
 }
