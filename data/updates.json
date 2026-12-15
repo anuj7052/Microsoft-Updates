@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-14T17:11:18.043Z",
+  "lastFetchedAt": "2026-12-15T13:26:52.575Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1256,6 +1256,14 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-14T17:11:18.043Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/14/announcing-new-builds-for-11-december-2026/",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+      "slug": "announcing-new-builds-for-14-december-2026",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-15T13:26:52.575Z"
     }
   ]
 }

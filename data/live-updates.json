@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T17:11:18.041Z",
+  "updatedAt": "2026-12-15T13:26:52.574Z",
   "items": [
+    {
+      "title": "Announcing new builds for 14 December 2026",
+      "summary": "Hey Windows Insiders, We have new Beta and Experimental (Future Platforms) builds today, and expect to share more this week on the other builds. Github Learn publishing is currently down so we will be posting all of toda",
+      "date": "2026-12-14T22:05:36.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+      "slug": "announcing-new-builds-for-14-december-2026",
+      "image": "/api/og?title=Announcing%20new%20builds%20for%2014%20December%202026&category=windows"
+    },
     {
       "title": "More control for developers over focus, media, and performance in complex web apps",
       "summary": "Imagine you're typing into a search box when a customer support chat finishes loading and suddenly moves your cursor into its own input. Or you close a video panel, only to hear the audio continue playing. Small interrup",
@@ -99,15 +108,6 @@
       "sourceUrl": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
       "slug": "announcing-new-builds-for-20-november-2026",
       "image": "/api/og?title=Announcing%20new%20builds%20for%2020%20November%202026&category=windows"
-    },
-    {
-      "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
-      "summary": "Rapidly evolving AI capabilities are redefining what sites can do for users on the web. With on-device AI in Microsoft The post Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge a",
-      "date": "2026-11-19T23:08:46.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
-      "slug": "hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-micro",
-      "image": "/api/og?title=Hybrid%20intelligence%20on%20the%20Web%3A%20Introducing%20Aion%20Instruct%20and%20Prompt%20API%20in%20Microsoft%20Edge&category=windows"
     },
     {
       "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
