@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:26:52.574Z",
+  "updatedAt": "2026-12-16T06:45:41.219Z",
   "items": [
     {
       "title": "Announcing new builds for 14 December 2026",
@@ -9,6 +9,15 @@
       "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
       "slug": "announcing-new-builds-for-14-december-2026",
       "image": "/api/og?title=Announcing%20new%20builds%20for%2014%20December%202026&category=windows"
+    },
+    {
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blo",
+      "date": "2026-12-14T17:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "slug": "the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure",
+      "image": "/api/og?title=The%20path%20from%20AI%20spend%20to%20AI%20value%20runs%20through%20your%20infrastructure&category=azure"
     },
     {
       "title": "More control for developers over focus, media, and performance in complex web apps",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
       "slug": "building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft",
       "image": "/api/og?title=Building%20the%20next%20generation%20of%20multimodal%20AI%20experiences%20with%20fal%20in%20Microsoft%20Foundry&category=azure"
-    },
-    {
-      "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",
-      "summary": "AI must be selected, architected, and managed as a continuous business discipline, not a series of isolated projects. The post Stop treating agents as one-off projects and start running them as a continuous discipline ap",
-      "date": "2026-11-05T17:00:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
-      "slug": "stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous",
-      "image": "/api/og?title=Stop%20treating%20agents%20as%20one-off%20projects%20and%20start%20running%20them%20as%20a%20continuous%20discipline&category=azure"
     }
   ]
 }
