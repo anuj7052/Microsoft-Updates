@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T17:52:55.404Z",
+  "updatedAt": "2026-12-16T23:56:20.676Z",
   "items": [
+    {
+      "title": "Announcing Experimental build for 16 December 2026",
+      "summary": "Hello Windows Insiders, Today, we’re releasing a new Windows 11 Insider Preview build to the Experimental channel, following Monday’s releases to the Beta, Beta (26H1) and Experimental (Future Platforms) channels. Releas",
+      "date": "2026-12-16T22:05:24.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
+      "slug": "announcing-experimental-build-for-16-december-2026",
+      "image": "/api/og?title=Announcing%20Experimental%20build%20for%2016%20December%202026&category=windows"
+    },
     {
       "title": "Edge makes the most of your memory with improved sleeping tabs",
       "summary": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020. With new improvements, we're now able to return even more memory b The post Edge makes the most of your memory with improved slee",
@@ -99,15 +108,6 @@
       "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
       "slug": "copilot-code-preview-now-available-to-windows-insiders-build-the-tool-you8217ve",
       "image": "/api/og?title=Copilot%20Code%20(Preview)%20now%20available%20to%20Windows%20Insiders%3A%20build%20the%20tool%20you%26%238217%3Bve%20been%20wishing%20f&category=windows"
-    },
-    {
-      "title": "Announcing new builds for 4 December 2026",
-      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
-      "date": "2026-12-04T18:05:50.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
-      "slug": "announcing-new-builds-for-4-december-2026",
-      "image": "/api/og?title=Announcing%20new%20builds%20for%204%20December%202026&category=windows"
     },
     {
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
