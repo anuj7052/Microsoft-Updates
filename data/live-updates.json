@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16T06:45:41.219Z",
+  "updatedAt": "2026-12-16T17:52:55.404Z",
   "items": [
+    {
+      "title": "Edge makes the most of your memory with improved sleeping tabs",
+      "summary": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020. With new improvements, we're now able to return even more memory b The post Edge makes the most of your memory with improved slee",
+      "date": "2026-12-16T17:05:51.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+      "slug": "edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs",
+      "image": "/api/og?title=Edge%20makes%20the%20most%20of%20your%20memory%20with%20improved%20sleeping%20tabs&category=windows"
+    },
+    {
+      "title": "Announcing the Microsoft Store Awards 2026 winners",
+      "summary": "The Microsoft Store Awards celebrate the apps and games that set a high bar for experiences on Windows. This year’s winners show that great Windows experiences can take many forms, from tools that help people create and ",
+      "date": "2026-12-16T17:00:50.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
+      "slug": "announcing-the-microsoft-store-awards-2026-winners",
+      "image": "/api/og?title=Announcing%20the%20Microsoft%20Store%20Awards%202026%20winners&category=windows"
+    },
     {
       "title": "Announcing new builds for 14 December 2026",
       "summary": "Hey Windows Insiders, We have new Beta and Experimental (Future Platforms) builds today, and expect to share more this week on the other builds. Github Learn publishing is currently down so we will be posting all of toda",
@@ -92,15 +110,6 @@
       "image": "/api/og?title=Announcing%20new%20builds%20for%204%20December%202026&category=windows"
     },
     {
-      "title": "2026 – A year in recap – Windows Accessibility",
-      "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by feedback and insights from the disability community. Much of that change shows up in everyday momen",
-      "date": "2026-12-03T17:00:00.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-      "slug": "2026-a-year-in-recap-windows-accessibility",
-      "image": "/api/og?title=2026%20%E2%80%93%20A%20year%20in%20recap%20%E2%80%93%20Windows%20Accessibility&category=windows"
-    },
-    {
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
       "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your",
       "date": "2026-12-02T17:00:00.000Z",
@@ -108,15 +117,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
       "slug": "from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft",
       "image": "/api/og?title=From%20sovereign%20datacenters%20to%20the%20factory%20floor%3A%20Azure%20on%20your%20terms%20at%20Microsoft%20Ignite%202026&category=azure"
-    },
-    {
-      "title": "Announcing new builds for 20 November 2026",
-      "summary": "Hello Windows Insiders, Today, we’re releasing new Windows 11 Insider Preview builds to the Beta and Experimental channels. New builds this week Select your channel below to view its release notes: Beta: The post Announc",
-      "date": "2026-11-20T18:05:27.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
-      "slug": "announcing-new-builds-for-20-november-2026",
-      "image": "/api/og?title=Announcing%20new%20builds%20for%2020%20November%202026&category=windows"
     },
     {
       "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
