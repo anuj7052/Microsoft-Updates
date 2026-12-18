@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T14:55:55.866Z",
+  "updatedAt": "2026-12-18T19:38:52.639Z",
   "items": [
     {
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azu",
-      "date": "2026-12-17T17:00:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "slug": "inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
-      "image": "/api/og?title=Inside%20the%20AI%20datacenter%3A%20How%20Microsoft%20and%20NVIDIA%20engineer%20for%20scale&category=azure"
+      "title": "Moving to post-quantum cryptography with Windows",
+      "summary": "How Windows helps organizations protect sensitive data with post-quantum cryptography algorithms and APIs, available today Cryptography is the foundation The post Moving to post-quantum cryptography with Windows appeared",
+      "date": "2026-12-18T17:15:49.000Z",
+      "category": "windows",
+      "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+      "slug": "moving-to-post-quantum-cryptography-with-windows",
+      "image": "/api/og?title=Moving%20to%20post-quantum%20cryptography%20with%20Windows&category=windows"
     },
     {
       "title": "Announcing Experimental build for 16 December 2026",
@@ -119,15 +119,6 @@
       "image": "/api/og?title=Post-quantum%20certificate%20changes%20coming%20to%20Microsoft%20Edge&category=windows"
     },
     {
-      "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you&#8217;ve been wishing for",
-      "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr The post Copilot Code (Preview) now available to Windows Insiders:",
-      "date": "2026-12-04T18:06:50.000Z",
-      "category": "windows",
-      "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
-      "slug": "copilot-code-preview-now-available-to-windows-insiders-build-the-tool-you8217ve",
-      "image": "/api/og?title=Copilot%20Code%20(Preview)%20now%20available%20to%20Windows%20Insiders%3A%20build%20the%20tool%20you%26%238217%3Bve%20been%20wishing%20f&category=windows"
-    },
-    {
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
       "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your",
       "date": "2026-12-02T17:00:00.000Z",
@@ -180,6 +171,15 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "slug": "continuous-improvement-comes-to-microsoft-foundry",
       "image": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307367-microsoftfoundry2"
+    },
+    {
+      "title": "Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent",
+      "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence. The po",
+      "date": "2026-11-17T18:05:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
+      "slug": "introducing-the-new-microsoft-iq-putting-your-organization8217s-intelligence-to",
+      "image": "/api/og?title=Introducing%20the%20new%20Microsoft%20IQ%3A%20Putting%20your%20organization%26%238217%3Bs%20intelligence%20to%20work%20in%20every%20ag&category=azure"
     }
   ]
 }

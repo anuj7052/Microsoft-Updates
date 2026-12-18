@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-18T14:55:55.867Z",
+  "lastFetchedAt": "2026-12-18T19:38:52.640Z",
   "seenGuids": [
     "https://blogs.windows.com/blog/2026/04/02/part-3-babylon-js-9-0-openpbr-and-additional-engine-updates/",
     "https://blogs.windows.com/blog/2026/04/03/announcing-windows-11-insider-preview-build-26220-8148-beta-channel/",
@@ -141,7 +141,8 @@
     "https://blogs.windows.com/blog/2026/12/14/announcing-new-builds-for-11-december-2026/",
     "https://blogs.windows.com/blog/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
     "https://blogs.windows.com/blog/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
-    "https://blogs.windows.com/blog/2026/12/16/announcing-experimental-build-for-16-december-2026/"
+    "https://blogs.windows.com/blog/2026/12/16/announcing-experimental-build-for-16-december-2026/",
+    "https://blogs.windows.com/blog/2026/12/18/moving-to-post-quantum-cryptography-with-windows/"
   ],
-  "totalArticles": 141
+  "totalArticles": 142
 }
