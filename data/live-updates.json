@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:38:52.639Z",
+  "updatedAt": "2026-12-18T23:30:57.824Z",
   "items": [
     {
       "title": "Moving to post-quantum cryptography with Windows",
@@ -9,6 +9,15 @@
       "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
       "slug": "moving-to-post-quantum-cryptography-with-windows",
       "image": "/api/og?title=Moving%20to%20post-quantum%20cryptography%20with%20Windows&category=windows"
+    },
+    {
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azu",
+      "date": "2026-12-17T17:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "slug": "inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
+      "image": "/api/og?title=Inside%20the%20AI%20datacenter%3A%20How%20Microsoft%20and%20NVIDIA%20engineer%20for%20scale&category=azure"
     },
     {
       "title": "Announcing Experimental build for 16 December 2026",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "slug": "continuous-improvement-comes-to-microsoft-foundry",
       "image": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307367-microsoftfoundry2"
-    },
-    {
-      "title": "Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent",
-      "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence. The po",
-      "date": "2026-11-17T18:05:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
-      "slug": "introducing-the-new-microsoft-iq-putting-your-organization8217s-intelligence-to",
-      "image": "/api/og?title=Introducing%20the%20new%20Microsoft%20IQ%3A%20Putting%20your%20organization%26%238217%3Bs%20intelligence%20to%20work%20in%20every%20ag&category=azure"
     }
   ]
 }
