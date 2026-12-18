@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T07:59:28.808Z",
+  "updatedAt": "2026-12-18T14:55:55.866Z",
   "items": [
+    {
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azu",
+      "date": "2026-12-17T17:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "slug": "inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
+      "image": "/api/og?title=Inside%20the%20AI%20datacenter%3A%20How%20Microsoft%20and%20NVIDIA%20engineer%20for%20scale&category=azure"
+    },
     {
       "title": "Announcing Experimental build for 16 December 2026",
       "summary": "Hello Windows Insiders, Today, we’re releasing a new Windows 11 Insider Preview build to the Experimental channel, following Monday’s releases to the Beta, Beta (26H1) and Experimental (Future Platforms) channels. Releas",
@@ -9,6 +18,15 @@
       "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
       "slug": "announcing-experimental-build-for-16-december-2026",
       "image": "/api/og?title=Announcing%20Experimental%20build%20for%2016%20December%202026&category=windows"
+    },
+    {
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to ",
+      "date": "2026-12-16T21:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "slug": "sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer",
+      "image": "/api/og?title=Sovereignty%20you%20can%20verify%3A%20How%20Microsoft%20and%20Intel%C2%AE%20build%20trust%20into%20every%20layer&category=azure"
     },
     {
       "title": "Edge makes the most of your memory with improved sleeping tabs",
@@ -162,24 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
       "slug": "continuous-improvement-comes-to-microsoft-foundry",
       "image": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307367-microsoftfoundry2"
-    },
-    {
-      "title": "Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent",
-      "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence. The po",
-      "date": "2026-11-17T18:05:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
-      "slug": "introducing-the-new-microsoft-iq-putting-your-organization8217s-intelligence-to",
-      "image": "/api/og?title=Introducing%20the%20new%20Microsoft%20IQ%3A%20Putting%20your%20organization%26%238217%3Bs%20intelligence%20to%20work%20in%20every%20ag&category=azure"
-    },
-    {
-      "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-      "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications. The post Building the next generation of multimodal AI experiences with fal",
-      "date": "2026-11-06T19:08:44.000Z",
-      "category": "azure",
-      "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-      "slug": "building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft",
-      "image": "/api/og?title=Building%20the%20next%20generation%20of%20multimodal%20AI%20experiences%20with%20fal%20in%20Microsoft%20Foundry&category=azure"
     }
   ]
 }
