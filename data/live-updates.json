@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:30:57.824Z",
+  "updatedAt": "2026-12-19T04:52:59.937Z",
   "items": [
     {
       "title": "Moving to post-quantum cryptography with Windows",
@@ -9,6 +9,15 @@
       "sourceUrl": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
       "slug": "moving-to-post-quantum-cryptography-with-windows",
       "image": "/api/og?title=Moving%20to%20post-quantum%20cryptography%20with%20Windows&category=windows"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernizati",
+      "date": "2026-12-18T17:00:25.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "slug": "strengthening-security-through-modernization",
+      "image": "/api/og?title=Strengthening%20security%20through%20modernization&category=azure"
     },
     {
       "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
       "slug": "azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-ag",
       "image": "/api/og?title=Azure%20Cobalt%20200%20VMs%20now%20available%2C%20proven%20on%20real%20workloads%20and%20built%20for%20the%20agentic%20era&category=azure"
-    },
-    {
-      "title": "Continuous improvement comes to Microsoft Foundry",
-      "summary": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control. The post Continuous improvement comes to Microsoft Foundry app",
-      "date": "2026-11-17T18:15:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
-      "slug": "continuous-improvement-comes-to-microsoft-foundry",
-      "image": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307367-microsoftfoundry2"
     }
   ]
 }
