@@ -1,5 +1,5 @@
 {
-  "lastFetchedAt": "2026-12-21T17:47:43.315Z",
+  "lastFetchedAt": "2026-12-22T00:21:26.728Z",
   "processed": [
     {
       "guid": "https://blogs.windows.com/blog/2026/03/30/announcing-windows-11-insider-preview-build-for-canary-channel-29558-1000/",
@@ -1296,6 +1296,22 @@
       "category": "windows",
       "riskLevel": "SAFE",
       "savedAt": "2026-12-18T19:38:52.640Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+      "slug": "closing-out-2026-with-gratitude-to-the-windows-insider-community",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-22T00:21:26.728Z"
+    },
+    {
+      "guid": "https://blogs.windows.com/blog/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+      "slug": "announcing-experimental-26h1-build-for-21-december-2026",
+      "category": "windows",
+      "riskLevel": "SAFE",
+      "savedAt": "2026-12-22T00:21:26.728Z"
     }
   ]
 }
