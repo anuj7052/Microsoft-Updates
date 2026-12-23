@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:45:39.599Z",
+  "updatedAt": "2026-12-23T15:40:35.129Z",
   "items": [
     {
       "title": "Closing out 2026 with gratitude to the Windows Insider community",
@@ -18,6 +18,15 @@
       "sourceUrl": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
       "slug": "announcing-experimental-26h1-build-for-21-december-2026",
       "image": "/api/og?title=Announcing%20Experimental%20(26H1)%20build%20for%2021%20December%202026&category=windows"
+    },
+    {
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cl",
+      "date": "2026-12-21T14:00:00.000Z",
+      "category": "azure",
+      "sourceUrl": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "slug": "gpt-ada-joins-63-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds",
+      "image": "/api/og?title=GPT-Ada%20joins%206.3%20Astra%20in%20Microsoft%20Foundry%3A%20Frontier%20intelligence%20for%20the%20world%E2%80%99s%20hardest%20problems&category=azure"
     },
     {
       "title": "Moving to post-quantum cryptography with Windows",
@@ -171,15 +180,6 @@
       "sourceUrl": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
       "slug": "microsoft-ignite-2026-what8217s-new-in-azure-the-platform-purpose-built-for-ai",
       "image": "/api/og?title=Microsoft%20Ignite%202026%3A%20What%26%238217%3Bs%20new%20in%20Azure%2C%20the%20platform%20purpose-built%20for%20AI&category=azure"
-    },
-    {
-      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-      "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and",
-      "date": "2026-11-17T18:20:00.000Z",
-      "category": "azure",
-      "sourceUrl": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
-      "slug": "azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-ag",
-      "image": "/api/og?title=Azure%20Cobalt%20200%20VMs%20now%20available%2C%20proven%20on%20real%20workloads%20and%20built%20for%20the%20agentic%20era&category=azure"
     }
   ]
 }
